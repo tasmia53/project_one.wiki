@@ -3,3 +3,5 @@ Please list the libraries here:
 > 1.  https://pypi.org/project/yahoofinancials/ - leading on pypi
 > 2.  https://pypi.org/project/yfinance/ - following next
 
+2. https://pydata.github.io/pandas-datareader/devel/readers/world-bank.html
+
