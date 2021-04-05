@@ -1,1 +1,5 @@
-Welcome to the project_one wiki!
+p1=  desc="A preservation portfolio is most appropriate for those that are in retirement, very low tolerance for risk and/or looking for  consistent monthly interest. This portfolio is 100% weighted towards fixed income."
+p2 = desc="A conservative portfolio is most appropriate for those with short time horizons, close to retirement, or low tolerance for risk. This portfolio is weighted towards fixed income."
+p3 =  desc="A balanced portfolio is most appropriate for those with medium time horizons and moderate risk tolerance. This portfolio is balanced between equity and fixed income"
+p4 =  desc="A aggressive portfolio is most appropriate for those with longer time horizons, young in age, and a higher risk tolerance."
+p5 =  desc="A all equity portfolio is most appropriate for those with longer time horizons, young in age, higher risk tolerance and high capacity to take risk.This portfolio is 100% weighted towards equity"
