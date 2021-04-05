@@ -4,4 +4,6 @@ Please list the libraries here:
 > 2.  https://pypi.org/project/yfinance/ - following next
 
 2. https://pydata.github.io/pandas-datareader/devel/readers/world-bank.html
+3. https://github.com/TaxFoundation/worldwide-corporate-tax-rates
+4. https://github.com/TaxFoundation/international-tax-competitiveness-index/tree/master/final_outputs
 
