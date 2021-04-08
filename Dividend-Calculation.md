@@ -27,7 +27,7 @@ Based on the analysis of the four ratios under dividend analysis, we should be c
    *   higher better
 2	dividend coverage ratio,
   * higher better
-o	free cash flow to equity, and 
-3 Positive & higher
-o	Net Debt to EBITDA.
-4  Higher the better
+3. free cash flow to equity, and 
+* Positive & higher
+4.	Net Debt to EBITDA.
+* Higher the better
