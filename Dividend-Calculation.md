@@ -24,10 +24,10 @@ Based on the analysis of the four ratios under dividend analysis, we should be c
 
 
 dividend payout ratio, 
- 1. higher better
+   *   higher better
 o	dividend coverage ratio,
- higher better
+  * higher better
 o	free cash flow to equity, and 
-2. Positive & higher
+* Positive & higher
 o	Net Debt to EBITDA.
-Higher the better
+* Higher the better
