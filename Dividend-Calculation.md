@@ -15,3 +15,10 @@ https://www.investopedia.com/terms/f/freecashflowtoequity.asp#:~:text=Free%20cas
 FCFE=Cash from operations−Capex+Net debt issued
 
 4.	Net debt to EBITDA = Total liability less cash and cash equivalents by its EBITDA – Harri 
+
+Based on the analysis of the four ratios under dividend analysis, we should be choosing the top performing stocks with:
+* Higher pay-out ratio, 
+* Consistent positive free cash flow, 
+* Higher dividend coverage ratio and 
+* Higher net debt to EBITDA 
+
